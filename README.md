@@ -41,7 +41,7 @@ Finally, it closes the loop by broadcasting these **AI-enhanced** focused insigh
 
 ## Prerequisites
 
-*   **n8n Instance**: A self-hosted or cloud version of n8n.
+*   **[n8n account](https://n8n.partnerlinks.io/om1efg2qgvwi)**: A self-hosted or cloud version of n8n.
 *   **Zoho CRM Account**: With permission to read Deals.
 *   **Google Account**: Access to Google Sheets.
 *   **Slack Workspace**: Permission to post messages to channels.
